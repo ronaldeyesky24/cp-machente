@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CP MACHENTE 2026 - Video Promocional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="video-style.css">
+</head>
+<body class="cinematic-mode">
+    <div id="video-container" class="aspect-16-9">
+        <!-- Start Overlay -->
+        <div id="start-overlay" class="overlay active">
+            <div class="overlay-content">
+                <h1 class="glow-text">CP MACHENTE 2026</h1>
+                <p>Presentación </p>
+                <button id="btn-play" class="premium-button">INICIAR VIDEO</button>
+            </div>
+        </div>
+
+        <!-- Cinema Screens -->
+        <div id="display-area">
+            <!-- Layers for transitions -->
+            <div id="layer-back" class="slide-layer"></div>
+            <div id="layer-front" class="slide-layer"></div>
+            
+            <!-- Video Layer -->
+            <video id="video-player" class="full-media" muted playsinline></video>
+        </div>
+
+        <!-- Title Overlays -->
+        <div id="title-overlay" class="title-layer">
+            <h2 id="dynamic-title" class="tracking-in-expand"></h2>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="audio1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="video-logic.js"></script>
+</body>
+</html>
